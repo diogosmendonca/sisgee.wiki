@@ -16,7 +16,7 @@ mkdir database/data
 ```
 /usr/lib/postgresql/10/bin/initdb -D /home/aluno/database/data
 ```
-3. mudar os parâmetros port e socket directory para valores que não precisem de permissão de root. Geralmente portas acima 8000 não precisam de permissão de root e o diretório /tmp todos os usuários tem acesso eu escolhi as portas 9123 e diretório /tmp
+3. mudar os parâmetros port e socket directory para valores que não precisem de permissão de root. Geralmente portas acima 8000 não precisam de permissão de root e o diretório /tmp todos os usuários tem acesso eu escolhi as portas 9123 e diretório /tmp. Lembre-se de descomentar os parâmetros, pois eles ficam comentados como padrão.
 ```
 gedit database/data/postgresql.conf
 ```
