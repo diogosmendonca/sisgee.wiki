@@ -20,9 +20,10 @@ mkdir database/data
 ```
 gedit database/data/postgresql.conf
 ```
-4. adicionar uma forma de autenticação md5 para conseguir logar com senha
+4. adicionar uma forma de autenticação md5 para conseguir logar com senha. Editar o arquivo e adicionar a seguinte linha no final dele.
 ```
-gedit database/data/pg_hba.conf 
+gedit database/data/pg_hba.conf
+host    all             all             0.0.0.0/0               md5 
 ```
 5. inicializar o banco de dados
 ```
